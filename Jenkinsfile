@@ -22,7 +22,7 @@ pipeline {
 
             steps {
 
-                echo 'Building project on branch:'
+                echo 'Building project on branch development:'
 
                 echo env.BRANCH_NAME
 
